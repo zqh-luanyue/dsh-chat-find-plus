@@ -12,6 +12,14 @@
   ],
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zqh-luanyue/dsh-chat-find-plus.git"
+  },
+  "homepage": "https://github.com/zqh-luanyue/dsh-chat-find-plus#readme",
+  "bugs": {
+    "url": "https://github.com/zqh-luanyue/dsh-chat-find-plus/issues"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
