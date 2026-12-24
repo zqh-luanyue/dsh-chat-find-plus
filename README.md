@@ -19,6 +19,8 @@ A browser-style **find-in-conversation** bar for DeepSeek Harness. Press `Ctrl+F
 
 16 秒循环演示（1200×810）：`Ctrl+F` 打开查找条 → 输入“周六”，实时匹配数 `1/5` → 按 `Enter` 依次跳到 `4/5`，橙色定位框跟随当前命中 → `Esc` 关闭并清除高亮。演示使用虚构的“周末徒步”对话和界面示意图，不是实际用户录屏。
 
+已在 DeepSeek Harness 官方社区的 *Show Your Plugins!* 版块发布（非官方项目展示）：[Discussion #16519 — Ctrl+F for your conversation](https://github.com/deepseek-ai/deepseek-harness/discussions/16519)。
+
 ## Screenshots / 截图
 
 > 以下均为**脱敏演示图**：使用虚构的“周末徒步行程规划”对话，不含任何真实聊天、项目、账号或密钥信息。

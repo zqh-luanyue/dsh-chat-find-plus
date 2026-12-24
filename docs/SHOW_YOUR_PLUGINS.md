@@ -1,8 +1,10 @@
-# Official Show Your Plugins post — draft
+# Official Show Your Plugins post
 
-> **Status: DRAFT, not posted.** Prepared 2026-12-24 for [DeepSeek Harness → Show Your Plugins!](https://github.com/deepseek-ai/deepseek-harness/discussions/categories/show-your-plugins). Re-check PR #26181 and obtain user confirmation before posting.
+> **Status: PUBLISHED** on 2026-12-24 at 22:43:31 (Asia/Shanghai) by `zqh-luanyue` in [DeepSeek Harness → Show Your Plugins!](https://github.com/deepseek-ai/deepseek-harness/discussions/categories/show-your-plugins).
 >
-> The category is bilingual. Use **either** the English draft below **or** the Chinese alternative — not both in the same discussion. The pure, automation-ready title/body is in `promo/show-your-plugins-post.json` in the workspace.
+> **Live discussion:** https://github.com/deepseek-ai/deepseek-harness/discussions/16519
+>
+> The **English** version below is the one that was published. The Chinese alternative was not posted. The exact published title/body and immutable post metadata are recorded in `promo/show-your-plugins-post.json` in the workspace. Do not submit a duplicate.
 
 ## 1. English draft (recommended for the official category)
 
@@ -131,5 +133,5 @@ MIT 许可。源码、问题反馈与建议：https://github.com/zqh-luanyue/dsh
 - **标题格式**为 `DSH | Project Name | One-line description`；已按此填写，中文备选使用版规中的全角分隔符。
 - **真实 DSH 集成已说明；** 项目 URL、简介、GIF/截图、安装方式和限制都在正文中。
 - **非官方显著标注；** 正文第一行就是非官方声明，且不暗示 DeepSeek 审核或背书。
-- **外部动作闸门：** 发布前重新查询 PR #26181，并取得用户明确确认；发布后回填真实 Discussion URL，不要重复发帖。
+- **外部动作已完成：** 发布前（北京时间 2026-12-24 22:39:38 及发布脚本执行时）重新查询 PR #26181，仍为 open、未合并，唯一红的 Submission gate 仅因仓库未满 24h；用户回复“继续执行”后，由 `zqh-luanyue` 发布英文稿并回填真实 Discussion URL。公开页面 HTTP 200，正文与核准 payload 逐字一致，GIF 的 `data-animated-image` 标签已渲染；不要重复发帖。
 - **凭据：** 发帖时由运行环境临时读取 GitHub 登录凭据，不写入仓库、文案、图片或日志。

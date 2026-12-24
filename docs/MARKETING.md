@@ -61,7 +61,10 @@
 
 ### 官方 Show Your Plugins 发帖稿
 
-`docs/SHOW_YOUR_PLUGINS.md` 是 **待确认、尚未发布** 的官方讨论区首发稿，含符合版规的标题（`DSH | Project Name | One-line description`）、非官方声明、项目链接、动态演示、与 DSH 的集成方式以及诚实的范围说明。发帖前需重新核对 PR #26181 状态并取得用户确认；版规原文见 https://github.com/deepseek-ai/deepseek-harness/discussions/2004 。
+`docs/SHOW_YOUR_PLUGINS.md` 记录已发布的官方讨论区首发稿，含符合版规的标题（`DSH | Project Name | One-line description`）、非官方声明、项目链接、动态演示、与 DSH 的集成方式以及诚实的范围说明。
+
+- **已发布（英文稿）：** https://github.com/deepseek-ai/deepseek-harness/discussions/16519 （2026-12-24 22:43:31 北京时间，作者 `zqh-luanyue`，分类 `Show Your Plugins!`）。
+- 中文备选稿保留在文档中供参考，没有另外发布；不要重复发帖。版规原文见 https://github.com/deepseek-ai/deepseek-harness/discussions/2004 。
 
 ### 英文短版（可直接用于 README hero / social）
 
