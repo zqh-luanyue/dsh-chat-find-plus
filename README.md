@@ -13,6 +13,12 @@
 
 A browser-style **find-in-conversation** bar for DeepSeek Harness. Press `Ctrl+F` inside the current conversation to search rendered message text, see live match counts, jump with Enter / Shift+Enter, and highlight every hit — with an orange spotlight on the current match.
 
+## Demo / 动态演示
+
+![Chat Find Plus 动态演示：按 Ctrl+F，输入“周六”，跳到第 4/5 个匹配，再按 Esc 清除高亮](assets/demo/chat-find-plus-demo.gif)
+
+16 秒循环演示（1200×810）：`Ctrl+F` 打开查找条 → 输入“周六”，实时匹配数 `1/5` → 按 `Enter` 依次跳到 `4/5`，橙色定位框跟随当前命中 → `Esc` 关闭并清除高亮。演示使用虚构的“周末徒步”对话和界面示意图，不是实际用户录屏。
+
 ## Screenshots / 截图
 
 > 以下均为**脱敏演示图**：使用虚构的“周末徒步行程规划”对话，不含任何真实聊天、项目、账号或密钥信息。

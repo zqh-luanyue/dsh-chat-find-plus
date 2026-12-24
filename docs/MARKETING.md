@@ -54,6 +54,14 @@
 | `assets/screenshots/01-find-in-conversation.png` | 浅色主题主界面：输入“周六”，当前为 `4/5`，所有命中高亮、当前项带橙色定位框与序号标签 |
 | `assets/screenshots/02-dark-theme.png` | 深色主题下的同一查找体验 |
 | `assets/screenshots/03-feature-card.png` | 功能总览卡片：卖点、查找条与定位高亮 |
+| `assets/demo/chat-find-plus-demo.gif` | 16 秒动态演示（1200×810，5.04 MiB）：`Ctrl+F` → 输入“周六” → 实时匹配计数 → `Enter` 跳转 → `4/5` 橙色定位框 → `Esc` 清除高亮 |
+| `assets/demo/chat-find-plus-demo-poster.png` | 动态演示 `4/5` 定格画面（1200×810，无损 PNG），可用作封面 |
+
+动态演示同样使用虚构的“周末徒步行程规划”对话与脱敏界面示意图。可复现源位于工作区 `D:\GWM\dsh-plugins\promo\demo.html`（配 `demo.css`、`demo.js`、`render-demo.cjs`、`build-gif.py`）。
+
+### 官方 Show Your Plugins 发帖稿
+
+`docs/SHOW_YOUR_PLUGINS.md` 是 **待确认、尚未发布** 的官方讨论区首发稿，含符合版规的标题（`DSH | Project Name | One-line description`）、非官方声明、项目链接、动态演示、与 DSH 的集成方式以及诚实的范围说明。发帖前需重新核对 PR #26181 状态并取得用户确认；版规原文见 https://github.com/deepseek-ai/deepseek-harness/discussions/2004 。
 
 ### 英文短版（可直接用于 README hero / social）
 
