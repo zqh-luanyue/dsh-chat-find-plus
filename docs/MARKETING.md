@@ -83,13 +83,13 @@ Privacy by design: search runs entirely in the browser over rendered message tex
 - 图标：上传 `assets/icon-180.png` 到仓库后，使用它的 GitHub raw 地址
 - 截图：仓库里的 `screenshots.json` 已声明 3 张图片
 
-建议的条目文件 `data/plugins/<owner>__<repo>.yml`：
+提交到 awesome-dsh-plugin 的条目文件 `data/plugins/zqh-luanyue__dsh-chat-find-plus.yml`：
 
 ```yaml
-url: https://github.com/<owner>/<repo>
-name: <owner>/<repo>
+url: https://github.com/zqh-luanyue/dsh-chat-find-plus
+name: zqh-luanyue/dsh-chat-find-plus
 category: ui
-icon: https://raw.githubusercontent.com/<owner>/<repo>/main/assets/icon-180.png
+icon: https://raw.githubusercontent.com/zqh-luanyue/dsh-chat-find-plus/main/assets/icon-180.png
 description:
   en: Adds a Ctrl+F find bar inside the current conversation with live match counts, highlights, and next/previous navigation.
   zh: 为当前对话添加 Ctrl+F 查找条，实时显示匹配数，高亮匹配并支持上下跳转。
@@ -98,4 +98,4 @@ description:
 > 市场要求 `description` 只描述功能、不带营销词；以上两条已按此撰写。README/详情页可使用前面的宣传文案。
 
 建议 PR 标题：`Add dsh-chat-find-plus`  
-建议 PR 正文：See the new `data/plugins/<owner>__dsh-chat-find-plus.yml`. The plugin source is at `<repo URL>`; it ships a `dsh.bundle` manifest, declares screenshots in `screenshots.json`, and has the `dsh-plugin` topic.
+建议 PR 正文：See the new `data/plugins/zqh-luanyue__dsh-chat-find-plus.yml`. The plugin source is at https://github.com/zqh-luanyue/dsh-chat-find-plus; it ships a `dsh.bundle` manifest, declares screenshots in `screenshots.json`, and has the `dsh-plugin` topic.
