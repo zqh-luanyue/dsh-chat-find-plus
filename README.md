@@ -66,7 +66,10 @@ A browser-style **find-in-conversation** bar for DeepSeek Harness. Press `Ctrl+F
 
 ## Install / 安装
 
-在 DSH 的 **设置 → 插件 → 添加插件** 中使用 GitHub 仓库 `https://github.com/zqh-luanyue/dsh-chat-find-plus`（或 `github:zqh-luanyue/dsh-chat-find-plus`）安装；也可以选择本目录做本地目录安装。
+**npm**：`dsh plugin --profile <profile> add dsh-chat-find-plus`，或在 DSH 的 **设置 → 插件 → 添加插件** 中搜索 `dsh-chat-find-plus`。  
+**GitHub**：使用 `github:zqh-luanyue/dsh-chat-find-plus` 或仓库 `https://github.com/zqh-luanyue/dsh-chat-find-plus`；也可以选择本目录做本地目录安装。
+
+npm 包页：https://www.npmjs.com/package/dsh-chat-find-plus
 
 要求：DSH `^0.3.0-rc.3`。
 
