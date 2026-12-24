@@ -1,0 +1,53 @@
+{
+  "name": "dsh-chat-find-plus",
+  "version": "0.1.0",
+  "description": "Browser-style find bar inside the current conversation: live match counts, highlights, next/previous navigation and Ctrl+F.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "chat",
+    "search",
+    "find",
+    "conversation"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg",
+    "screenshots.json",
+    "assets",
+    "docs"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3",
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    },
+    "manifestVersion": 1
+  }
+}

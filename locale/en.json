@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat Find Plus",
+    "description": "Browser-style find bar inside the current conversation: Ctrl+F to open, live match counts, highlighted matches with a spotlight, Enter / Shift+Enter navigation, cross-markup matching, and auto-reveal of expandable folded content."
+  }
+}
